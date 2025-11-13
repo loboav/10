@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Apartments>
+  <Apartment>
+    <Id>1</Id>
+    <Region>Центральный</Region>
+    <Address>ул. Ленина, 15</Address>
+    <Rooms>2</Rooms>
+    <Area>55</Area>
+    <Floor>5</Floor>
+    <PricePerDay>80</PricePerDay>
+    <Description>Уютная квартира в центре города с современным ремонтом</Description>
+    <Views>0</Views>
+    <IsAvailable>true</IsAvailable>
+  </Apartment>
+  <Apartment>
+    <Id>2</Id>
+    <Region>Центральный</Region>
+    <Address>пр. Независимости, 45</Address>
+    <Rooms>1</Rooms>
+    <Area>38</Area>
+    <Floor>3</Floor>
+    <PricePerDay>60</PricePerDay>
+    <Description>Однокомнатная квартира рядом с метро</Description>
+    <Views>0</Views>
+    <IsAvailable>true</IsAvailable>
+  </Apartment>
+  <Apartment>
+    <Id>3</Id>
+    <Region>Московский</Region>
+    <Address>ул. Притыцкого, 89</Address>
+    <Rooms>3</Rooms>
+    <Area>75</Area>
+    <Floor>8</Floor>
+    <PricePerDay>100</PricePerDay>
+    <Description>Просторная трехкомнатная квартира с балконом</Description>
+    <Views>0</Views>
+    <IsAvailable>true</IsAvailable>
+  </Apartment>
+  <Apartment>
+    <Id>4</Id>
+    <Region>Московский</Region>
+    <Address>ул. Кальварийская, 23</Address>
+    <Rooms>2</Rooms>
+    <Area>62</Area>
+    <Floor>4</Floor>
+    <PricePerDay>75</PricePerDay>
+    <Description>Квартира с хорошим видом из окна</Description>
+    <Views>0</Views>
+    <IsAvailable>true</IsAvailable>
+  </Apartment>
+  <Apartment>
+    <Id>5</Id>
+    <Region>Фрунзенский</Region>
+    <Address>ул. Ольшевского, 67</Address>
+    <Rooms>1</Rooms>
+    <Area>42</Area>
+    <Floor>2</Floor>
+    <PricePerDay>55</PricePerDay>
+    <Description>Небольшая квартира в тихом районе</Description>
+    <Views>0</Views>
+    <IsAvailable>true</IsAvailable>
+  </Apartment>
+  <Apartment>
+    <Id>6</Id>
+    <Region>Фрунзенский</Region>
+    <Address>пр. Дзержинского, 104</Address>
+    <Rooms>3</Rooms>
+    <Area>82</Area>
+    <Floor>6</Floor>
+    <PricePerDay>95</PricePerDay>
+    <Description>Современная квартира с отличной планировкой</Description>
+    <Views>0</Views>
+    <IsAvailable>true</IsAvailable>
+  </Apartment>
+  <Apartment>
+    <Id>7</Id>
+    <Region>Советский</Region>
+    <Address>ул. Богдановича, 34</Address>
+    <Rooms>2</Rooms>
+    <Area>58</Area>
+    <Floor>7</Floor>
+    <PricePerDay>70</PricePerDay>
+    <Description>Квартира после ремонта, вся мебель и техника</Description>
+    <Views>0</Views>
+    <IsAvailable>true</IsAvailable>
+  </Apartment>
+  <Apartment>
+    <Id>8</Id>
+    <Region>Советский</Region>
+    <Address>ул. Козлова, 12</Address>
+    <Rooms>1</Rooms>
+    <Area>35</Area>
+    <Floor>1</Floor>
+    <PricePerDay>50</PricePerDay>
+    <Description>Компактная квартира для одного человека</Description>
+    <Views>0</Views>
+    <IsAvailable>true</IsAvailable>
+  </Apartment>
+</Apartments>
