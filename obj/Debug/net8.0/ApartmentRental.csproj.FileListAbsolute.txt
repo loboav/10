@@ -1,0 +1,29 @@
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\bin\Debug\net8.0\ApartmentRental.exe
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\bin\Debug\net8.0\ApartmentRental.deps.json
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\bin\Debug\net8.0\ApartmentRental.runtimeconfig.json
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\bin\Debug\net8.0\ApartmentRental.dll
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\bin\Debug\net8.0\ApartmentRental.pdb
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\obj\Debug\net8.0\ApartmentRental.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\obj\Debug\net8.0\ApartmentRental.AssemblyInfoInputs.cache
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\obj\Debug\net8.0\ApartmentRental.AssemblyInfo.cs
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\obj\Debug\net8.0\ApartmentRental.csproj.CoreCompileInputs.cache
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\obj\Debug\net8.0\ApartmentRental.dll
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\obj\Debug\net8.0\refint\ApartmentRental.dll
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\obj\Debug\net8.0\ApartmentRental.pdb
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\obj\Debug\net8.0\ApartmentRental.genruntimeconfig.cache
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\obj\Debug\net8.0\ref\ApartmentRental.dll
+C:\Users\loboa\Desktop\лабы\рис\лаб 10\obj\Debug\net8.0\ApartmentRental.sourcelink.json
+C:\Users\loboa\Desktop\лабы\рис\10\bin\Debug\net8.0\ApartmentRental.exe
+C:\Users\loboa\Desktop\лабы\рис\10\bin\Debug\net8.0\ApartmentRental.deps.json
+C:\Users\loboa\Desktop\лабы\рис\10\bin\Debug\net8.0\ApartmentRental.runtimeconfig.json
+C:\Users\loboa\Desktop\лабы\рис\10\bin\Debug\net8.0\ApartmentRental.dll
+C:\Users\loboa\Desktop\лабы\рис\10\bin\Debug\net8.0\ApartmentRental.pdb
+C:\Users\loboa\Desktop\лабы\рис\10\obj\Debug\net8.0\ApartmentRental.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\loboa\Desktop\лабы\рис\10\obj\Debug\net8.0\ApartmentRental.AssemblyInfoInputs.cache
+C:\Users\loboa\Desktop\лабы\рис\10\obj\Debug\net8.0\ApartmentRental.AssemblyInfo.cs
+C:\Users\loboa\Desktop\лабы\рис\10\obj\Debug\net8.0\ApartmentRental.csproj.CoreCompileInputs.cache
+C:\Users\loboa\Desktop\лабы\рис\10\obj\Debug\net8.0\ApartmentRental.dll
+C:\Users\loboa\Desktop\лабы\рис\10\obj\Debug\net8.0\refint\ApartmentRental.dll
+C:\Users\loboa\Desktop\лабы\рис\10\obj\Debug\net8.0\ApartmentRental.pdb
+C:\Users\loboa\Desktop\лабы\рис\10\obj\Debug\net8.0\ApartmentRental.genruntimeconfig.cache
+C:\Users\loboa\Desktop\лабы\рис\10\obj\Debug\net8.0\ref\ApartmentRental.dll
